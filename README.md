@@ -1,37 +1,96 @@
-# HookTrack skills
+<p align="center">
+  <a href="https://hooktrack.app">
+    <img src="assets/icon.png" alt="HookTrack" width="96" />
+  </a>
+</p>
 
-Six ready-made flows for app founders who market on TikTok, Instagram and YouTube. Each one tells your AI agent which [HookTrack](https://hooktrack.app) tools to call, in what order, and what to do with the answer.
+<h3 align="center">HookTrack Skills</h3>
 
-| Skill | Ask your agent |
-|---|---|
-| `morning-pulse` | "How did my accounts do? What do I do today?" |
-| `find-winning-formats` | "What should we post next?" |
-| `competitor-farm-teardown` | "How does Rival App get its views?" |
-| `kill-or-scale-review` | "Weekly review: what works, what do we stop?" |
-| `comment-intent-miner` | "What do viewers say under this post?" |
-| `video-hook-teardown` | "Why does this video work? Make a brief to copy it." |
+<p align="center">
+  <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent_Skills-format-000000" alt="Agent Skills format" /></a>
+  <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude_Code-plugin-D97757" alt="Claude Code plugin" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license" /></a>
+</p>
 
-The skills use the HookTrack MCP server (`https://hooktrack.app/api/mcp`). The library of app promo posts works without an account; your own accounts, installs and live research need you to connect HookTrack.
+<p align="center">
+  Agent skills for app founders who grow on TikTok, Instagram and YouTube:<br />
+  a morning check, what to post next, rivals taken apart, and a weekly kill-or-scale.
+</p>
 
-## Install
+## How it works
 
-**Claude Code**
+Each skill is a short playbook your AI agent follows. It says which [HookTrack](https://hooktrack.app) tools to call, in what order, and how to turn the answer into a plan you can act on today.
 
-```
+The tools come from the HookTrack MCP server, `https://hooktrack.app/api/mcp`. The library of other apps' promo posts works without an account. Your own accounts, installs and live research need you to sign in.
+
+## Skills
+
+| Skill | Use it when | Ask your agent |
+| --- | --- | --- |
+| [morning-pulse](plugins/hooktrack/skills/morning-pulse/) | You start the day | "How did my accounts do? What do I do today?" |
+| [find-winning-formats](plugins/hooktrack/skills/find-winning-formats/) | You need the next thing to post | "What should we post next?" |
+| [competitor-farm-teardown](plugins/hooktrack/skills/competitor-farm-teardown/) | A rival app grows faster than you | "How does Rival App get its views?" |
+| [kill-or-scale-review](plugins/hooktrack/skills/kill-or-scale-review/) | It is the end of the week | "Weekly review: what works, what do we stop?" |
+| [comment-intent-miner](plugins/hooktrack/skills/comment-intent-miner/) | A post got views but no installs | "What do viewers say under this post?" |
+| [video-hook-teardown](plugins/hooktrack/skills/video-hook-teardown/) | You found a video worth copying | "Why does this video work? Make a brief to copy it." |
+
+## Installation
+
+| Path | Best for |
+| --- | --- |
+| [Claude Code plugin](#claude-code) | Claude Code. Adds the skills and the MCP server in one step, with updates. |
+| [Claude apps](#claude-web-and-desktop) | Claude on the web and on desktop. |
+| [Skills CLI](#skills-cli) | Cursor, Codex, GitHub Copilot, Windsurf, Gemini CLI and other agents. |
+
+### Claude Code
+
+```text
 /plugin marketplace add hooktrack-app/skills
 /plugin install hooktrack@hooktrack
 ```
 
-This adds the six skills and the HookTrack MCP server. Run `/mcp` to sign in.
+Then run `/mcp`, pick `hooktrack`, and sign in.
 
-**Claude (web and desktop)**
+### Claude web and desktop
 
-Customize › Plugins › Add › Add marketplace, then type `hooktrack-app/skills`. Or add one skill: download its folder from `plugins/hooktrack/skills/` as a zip and upload it under Customize › Skills. Connect HookTrack under Connectors with `https://hooktrack.app/api/mcp`.
+1. Open **Customize › Plugins › Add › Add marketplace** and type `hooktrack-app/skills`.
+2. Open **Connectors › Add custom connector** and paste `https://hooktrack.app/api/mcp`.
 
-**Codex, Cursor and other agents that read `SKILL.md`**
+To add one skill only: download its folder as a zip and upload it under **Customize › Skills**.
 
-Copy the folders from `plugins/hooktrack/skills/` into your agent's skills folder (Codex: `.agents/skills/`), and add `https://hooktrack.app/api/mcp` as a remote MCP server.
+### Skills CLI
 
-## Docs
+Install every skill with the [skills CLI](https://skills.sh/docs/cli):
 
-How each HookTrack tool works: [hooktrack.app/docs](https://hooktrack.app/docs).
+```bash
+npx skills@latest add hooktrack-app/skills --skill '*'
+```
+
+Then add `https://hooktrack.app/api/mcp` to your agent as a remote MCP server. [Setup for each agent](https://hooktrack.app/docs).
+
+## Try it
+
+Once installed, ask in your own words. The agent picks the skill from what you ask.
+
+```text
+How did my accounts do overnight? What should I post today?
+```
+
+```text
+Take this video apart and write a brief a creator can film: https://www.tiktok.com/@...
+```
+
+```text
+Find formats that work for meditation apps right now.
+```
+
+## Links
+
+- [Docs](https://hooktrack.app/docs): setup for each agent
+- [Tools](https://hooktrack.app/docs/tools): every HookTrack tool, what it returns and what it costs
+- [HookTrack](https://hooktrack.app): track your accounts, test hooks, tie posts to installs
+- Questions: support@hooktrack.app
+
+## License
+
+[MIT](LICENSE)
