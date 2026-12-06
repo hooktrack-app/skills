@@ -1,0 +1,14 @@
+{
+  "name": "hooktrack",
+  "version": "1.0.0",
+  "description": "Short-video marketing skills for app founders, on HookTrack's TikTok, Instagram and YouTube data.",
+  "author": {
+    "name": "HookTrack",
+    "email": "support@hooktrack.app",
+    "url": "https://hooktrack.app"
+  },
+  "homepage": "https://hooktrack.app/docs",
+  "repository": "https://github.com/hooktrack-app/skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://hooktrack.app/legal/privacy"
+}

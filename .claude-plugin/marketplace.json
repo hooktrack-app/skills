@@ -1,0 +1,15 @@
+{
+  "name": "hooktrack",
+  "description": "HookTrack skills for app founders who market on short video.",
+  "owner": {
+    "name": "HookTrack",
+    "email": "support@hooktrack.app"
+  },
+  "plugins": [
+    {
+      "name": "hooktrack",
+      "source": "./plugins/hooktrack",
+      "description": "Short-video marketing skills for app founders: morning check, winning formats, competitor teardown, kill-or-scale review, comment intent, video hook teardown."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "hooktrack": { "type": "http", "url": "https://hooktrack.app/api/mcp" }
+  }
+}
