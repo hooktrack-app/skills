@@ -7,7 +7,7 @@
 <h3 align="center">HookTrack Skills</h3>
 
 <p align="center">
-  <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent_Skills-format-000000" alt="Agent Skills format" /></a>
+  <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent_Skills-compatible-brightgreen" alt="Agent Skills compatible" /></a>
   <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude_Code-plugin-D97757" alt="Claude Code plugin" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license" /></a>
 </p>
